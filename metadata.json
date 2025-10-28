@@ -1,0 +1,5 @@
+{
+  "name": "LapSync",
+  "description": "A feature-rich lap timer with configurable voice and beep alerts, lap tracking, and a theme switcher for an excellent user experience.",
+  "requestFramePermissions": []
+}
